@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" role="img" aria-label="بيتزا ساخنة">
+  <defs>
+    <radialGradient id="plate" cx="50%" cy="45%" r="65%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".72" stop-color="#fff7ed"/>
+      <stop offset="1" stop-color="#fed7aa"/>
+    </radialGradient>
+    <radialGradient id="pizza" cx="48%" cy="48%" r="62%">
+      <stop offset="0" stop-color="#ffd166"/>
+      <stop offset=".72" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#b45309"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="28" stdDeviation="24" flood-color="#7c2d12" flood-opacity=".26"/>
+    </filter>
+    <linearGradient id="steam" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="320" cy="292" rx="250" ry="176" fill="url(#plate)" filter="url(#shadow)"/>
+  <circle cx="320" cy="292" r="158" fill="#92400e"/>
+  <circle cx="320" cy="292" r="139" fill="url(#pizza)"/>
+  <circle cx="320" cy="292" r="92" fill="#fbbf24" opacity=".45"/>
+  <path d="M320 154v278M182 292h276M221 193l198 198M419 193 221 391" stroke="#b45309" stroke-width="5" opacity=".42"/>
+  <g fill="#b91c1c" stroke="#ef4444" stroke-width="6">
+    <circle cx="278" cy="237" r="18"/><circle cx="360" cy="229" r="18"/>
+    <circle cx="389" cy="315" r="18"/><circle cx="285" cy="344" r="18"/>
+    <circle cx="244" cy="288" r="16"/><circle cx="334" cy="288" r="16"/>
+  </g>
+  <g fill="#15803d">
+    <circle cx="308" cy="208" r="8"/><circle cx="410" cy="269" r="8"/><circle cx="238" cy="337" r="8"/><circle cx="349" cy="367" r="8"/>
+  </g>
+  <g fill="#fff7ad" opacity=".85">
+    <path d="M292 260c24 4 42 16 55 36" stroke="#fff7ad" stroke-width="10" stroke-linecap="round" fill="none"/>
+    <path d="M238 264c20-10 38-11 55-3" stroke="#fff7ad" stroke-width="9" stroke-linecap="round" fill="none"/>
+  </g>
+  <path d="M230 94c-24 28-4 45-22 70" stroke="url(#steam)" stroke-width="15" stroke-linecap="round" fill="none"/>
+  <path d="M320 70c-24 34 11 50-16 82" stroke="url(#steam)" stroke-width="15" stroke-linecap="round" fill="none"/>
+  <path d="M414 102c-21 23-1 38-19 62" stroke="url(#steam)" stroke-width="14" stroke-linecap="round" fill="none"/>
+</svg>

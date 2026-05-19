@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="بيتزا السلطان يقدم ألذ أنواع البيتزا المحضرة من مكونات طازجة. اطلب الآن واستمتع بطعم لا ينسى وتوصيل سريع في المدينة." />
+  <meta name="theme-color" content="#111827" />
+  <title>بيتزا السلطان | ألذ بيتزا في المدينة</title>
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://pizza-sultan.com/" />
+  <meta property="og:title" content="بيتزا السلطان | ألذ بيتزا في المدينة" />
+  <meta property="og:description" content="بيتزا السلطان يقدم ألذ أنواع البيتزا المحضرة من مكونات طازجة. اطلب الآن واستمتع بطعم لا ينسى وتوصيل سريع!" />
+  <meta property="og:image" content="https://pizza-sultan.com/assets/premium_pizza.png" />
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://pizza-sultan.com/" />
+  <meta property="twitter:title" content="بيتزا السلطان | ألذ بيتزا في المدينة" />
+  <meta property="twitter:description" content="بيتزا السلطان يقدم ألذ أنواع البيتزا المحضرة من مكونات طازجة. اطلب الآن واستمتع بطعم لا ينسى وتوصيل سريع!" />
+  <meta property="twitter:image" content="https://pizza-sultan.com/assets/premium_pizza.png" />
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800;900&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="top-strip">
+    <div class="container strip-content">
+      <p>🔥 عرض اليوم: خصم 20% على أول طلب من الموقع</p>
+      <a href="#order">اطلب الآن</a>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar container" aria-label="التنقل الرئيسي">
+      <a href="#home" class="brand" aria-label="العودة للرئيسية">
+        <img src="assets/logo.svg" alt="" />
+        <span>
+          <strong>بيتزا السلطان</strong>
+          <small>طازجة • ساخنة • سريعة</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح وإغلاق القائمة" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">الرئيسية</a></li>
+        <li><a href="#about">من نحن</a></li>
+        <li><a href="#menu">القائمة</a></li>
+        <li><a href="#offers">العروض</a></li>
+        <li><a href="#reviews">الآراء</a></li>
+        <li><a href="#order">الطلب</a></li>
+      </ul>
+
+      <a href="tel:+967772582463" class="nav-cta" dir="ltr">
+        <span>📞</span>
+        <strong>+967 772 582 463</strong>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section observe-section" id="home">
+      <div class="hero-bg hero-bg-one"></div>
+      <div class="hero-bg hero-bg-two"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="eyebrow">توصيل خلال 30 دقيقة داخل المدينة</span>
+          <h1>بيتزا ساخنة بطعم فاخر وتصميم طلب أسهل</h1>
+          <p>
+            استمتع بتجربة فريدة مع أشهى أنواع البيتزا المحضرة يومياً من مكونات طازجة. تصفح قائمتنا المتنوعة واكتشف العروض الحصرية التي نقدمها خصيصاً لك.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary">استعرض القائمة</a>
+            <a href="#offers" class="btn btn-ghost">العروض اليومية</a>
+          </div>
+
+          <div class="trust-row" aria-label="مميزات المطعم">
+            <div><strong>4.9/5</strong><span>تقييم العملاء</span></div>
+            <div><strong>+1200</strong><span>طلب ناجح</span></div>
+            <div><strong>100%</strong><span>مكونات طازجة</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal-scale">
+          <div class="floating-card card-time">
+            <span>⏱️</span>
+            <div><strong>30 دقيقة</strong><small>متوسط التوصيل</small></div>
+          </div>
+
+          <img src="assets/02f6dec9-d557-453b-8dc5-4c24eb1283af.png" alt="بيتزا السلطان الساخنة" class="pizza-img" />
+
+          <div class="floating-card card-price">
+            <span><img src="assets/hero-pizza.svg" alt="pizza" style="width:24px;height:24px;"></span>
+            <div><strong>من $6.99</strong><small>وجبات فردية وعائلية</small></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container quick-order">
+        <div>
+          <span>📍</span>
+          <p><strong>حدد موقعك</strong><small>داخل المدينة الرئيسية</small></p>
+        </div>
+        <div>
+          <span>🍽️</span>
+          <p><strong>اختر وجبتك</strong><small>بيتزا، جانبي، مشروبات</small></p>
+        </div>
+        <div>
+          <span>🚀</span>
+          <p><strong>استلم طلبك</strong><small>ساخن وبسرعة</small></p>
+        </div>
+        <a href="#order" class="btn btn-dark">ابدأ الطلب</a>
+      </div>
+    </section>
+
+    <section class="section about observe-section" id="about">
+      <div class="container split-grid">
+        <div class="story-card reveal-left">
+          <img src="assets/1de75529-590a-4760-9851-2aaee165b022.png" alt="بيتزا ساخنة طازجة" class="story-hero-img" />
+          <span class="story-icon">👨‍🍳</span>
+          <h2>نحضر كل طلب وكأنه للبيت</h2>
+          <p>
+            نستخدم عجينة يومية، صلصة محضّرة داخل المطعم، وأجبان مختارة بعناية فائقة.
+            كل تفصيلة في طبقك محضرة بحب لتمنحك المذاق الأصيل الذي لا يُنسى.
+          </p>
+          <div class="mini-gallery">
+            <span>🍅</span><span>🧀</span><span>🌿</span><span>🔥</span>
+          </div>
+        </div>
+
+        <div class="section-copy reveal-right">
+          <span class="section-label">لماذا نحن؟</span>
+          <h2>مذاق أصيل، مكونات طازجة، وخدمة استثنائية</h2>
+          <p>
+            نهتم بأدق التفاصيل لنضمن لك تجربة لا تُنسى: من جودة المكونات، وسرعة التحضير،
+            إلى التوصيل السريع الذي يحافظ على وجبتك ساخنة ولذيذة.
+          </p>
+
+          <div class="features-grid">
+            <article>
+              <span>🍅</span>
+              <h3>مكونات طازجة</h3>
+              <p>خضار وأجبان ولحوم تُختار بعناية فائقة كل يوم.</p>
+            </article>
+            <article>
+              <span>🔥</span>
+              <h3>خبز على الحطب</h3>
+              <p>نخبز البيتزا في أفران تقليدية لمذاق مقرمش وأصيل.</p>
+            </article>
+            <article>
+              <span>⚡</span>
+              <h3>توصيل سريع</h3>
+              <p>وجبتك تصلك ساخنة أينما كنت في وقت قياسي.</p>
+            </article>
+            <article>
+              <span>👨‍🍳</span>
+              <h3>وصفات سرية</h3>
+              <p>صلصات وتتبيلات خاصة تجعل طعمنا فريداً ومميزاً.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section menu-section observe-section" id="menu">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-label">قائمة الطعام</span>
+          <h2>اختيارات شهية ترضي جميع الأذواق</h2>
+          <p>تصفح قائمتنا المتنوعة واختر ما يناسبك من البيتزا والمقبلات.</p>
+        </div>
+
+        <div class="menu-toolbar reveal">
+          <div class="menu-filters" role="tablist" aria-label="تصفية قائمة الطعام">
+            <button class="filter-btn active" data-filter="all">الكل</button>
+            <button class="filter-btn" data-filter="pizza">بيتزا</button>
+            <button class="filter-btn" data-filter="side">جانبي</button>
+            <button class="filter-btn" data-filter="drink">مشروبات</button>
+          </div>
+          <div class="cart-pill" id="cartPill">🛒 <span id="cartCount">0</span> عناصر</div>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <article class="menu-card reveal" data-category="pizza" data-name="بيتزا السلطان الخاصة">
+            <div class="menu-thumb premium"><img src="assets/premium_pizza.png" alt="بيتزا السلطان الخاصة" style="width: 130px; height: 130px; object-fit: contain; filter: drop-shadow(0 15px 25px rgba(0,0,0,0.8));"></div>
+            <div class="menu-body">
+              <div class="menu-title">
+                <h3>بيتزا السلطان الخاصة</h3>
+                <span>الأكثر طلبًا</span>
+              </div>
+              <p>بيبروني، فطر، زيتون، جبنة موتزاريلا، وصلصة سرية.</p>
+              <div class="menu-bottom">
+                <strong>$11.99</strong>
+                <button class="add-btn">إضافة للطلب</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="pizza" data-name="مارغريتا كلاسيك">
+            <div class="menu-thumb"><img src="assets/margherita_pizza.png" alt="مارغريتا كلاسيك" style="width: 130px; height: 130px; object-fit: contain; filter: drop-shadow(0 15px 25px rgba(0,0,0,0.8));"></div>
+            <div class="menu-body">
+              <div class="menu-title">
+                <h3>مارغريتا كلاسيك</h3>
+                <span>خفيفة</span>
+              </div>
+              <p>صلصة طماطم، ريحان طازج، وجبنة موتزاريلا ناعمة.</p>
+              <div class="menu-bottom">
+                <strong>$7.50</strong>
+                <button class="add-btn">إضافة للطلب</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="pizza" data-name="بيتزا سبايسي">
+            <div class="menu-thumb hot"><img src="assets/spicy_pizza.png" alt="بيتزا سبايسي" style="width: 130px; height: 130px; object-fit: contain; filter: drop-shadow(0 15px 25px rgba(0,0,0,0.8));"></div>
+            <div class="menu-body">
+              <div class="menu-title">
+                <h3>بيتزا سبايسي</h3>
+                <span>حارة</span>
+              </div>
+              <p>دجاج حار، فلفل هلابينو، صوص سبايسي، وجبنة ذائبة.</p>
+              <div class="menu-bottom">
+                <strong>$9.25</strong>
+                <button class="add-btn">إضافة للطلب</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="pizza" data-name="بيتزا خضار">
+            <div class="menu-thumb green"><img src="assets/veggie_pizza.png" alt="بيتزا خضار" style="width: 130px; height: 130px; object-fit: contain; filter: drop-shadow(0 15px 25px rgba(0,0,0,0.8));"></div>
+            <div class="menu-body">
+              <div class="menu-title">
+                <h3>بيتزا خضار</h3>
+                <span>صحية</span>
+              </div>
+              <p>فلفل، ذرة، زيتون، فطر، وبصل مع صلصة طازجة.</p>
+              <div class="menu-bottom">
+                <strong>$8.75</strong>
+                <button class="add-btn">إضافة للطلب</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="side" data-name="بطاطس كرنشي">
+            <div class="menu-thumb"><img src="assets/french_fries.png" alt="بطاطس كرنشي" style="width: 130px; height: 130px; object-fit: contain; filter: drop-shadow(0 15px 25px rgba(0,0,0,0.8));"></div>
+            <div class="menu-body">
+              <div class="menu-title">
+                <h3>بطاطس كرنشي</h3>
+                <span>جانبي</span>
+              </div>
+              <p>بطاطس مقرمشة تقدم مع صوص الجبن أو الثوم.</p>
+              <div class="menu-bottom">
+                <strong>$3.25</strong>
+                <button class="add-btn">إضافة للطلب</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="side" data-name="سلطة إيطالية">
+            <div class="menu-thumb green"><img src="assets/4fa259d3-3643-44c1-a4a7-6d43b8e272aa.png" alt="سلطة إيطالية" style="width: 130px; height: 130px; object-fit: contain; filter: drop-shadow(0 15px 25px rgba(0,0,0,0.8));"></div>
+            <div class="menu-body">
+              <div class="menu-title">
+                <h3>سلطة إيطالية</h3>
+                <span>طازجة</span>
+              </div>
+              <p>خضروات طازجة مع صوص خفيف مناسب مع البيتزا.</p>
+              <div class="menu-bottom">
+                <strong>$4.00</strong>
+                <button class="add-btn">إضافة للطلب</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="drink" data-name="مشروب غازي">
+            <div class="menu-thumb blue"><img src="assets/fresh_drink.png" alt="مشروب غازي" style="width: 120px; height: 130px; object-fit: cover; border-radius: 16px; filter: drop-shadow(0 15px 25px rgba(0,0,0,0.8));"></div>
+            <div class="menu-body">
+              <div class="menu-title">
+                <h3>مشروب غازي</h3>
+                <span>بارد</span>
+              </div>
+              <p>مشروبات باردة متنوعة تناسب كل الوجبات.</p>
+              <div class="menu-bottom">
+                <strong>$1.50</strong>
+                <button class="add-btn">إضافة للطلب</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="drink" data-name="عصير طبيعي">
+            <div class="menu-thumb green"><img src="assets/55acc400-5bbf-488b-8585-ccc80d40c2ae.png" alt="عصير طبيعي" style="width: 120px; height: 130px; object-fit: cover; border-radius: 16px; filter: drop-shadow(0 15px 25px rgba(0,0,0,0.8));"></div>
+            <div class="menu-body">
+              <div class="menu-title">
+                <h3>عصير طبيعي</h3>
+                <span>طبيعي</span>
+              </div>
+              <p>عصير موسمي بارد ومحضر مباشرة عند الطلب.</p>
+              <div class="menu-bottom">
+                <strong>$2.50</strong>
+                <button class="add-btn">إضافة للطلب</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section offers observe-section" id="offers">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-label">العروض اليومية</span>
+          <h2>باقات توفيرية لك ولعائلتك</h2>
+          <p>اختر من بين عروضنا اليومية واستمتع بوجبة كاملة بأفضل الأسعار.</p>
+        </div>
+
+        <div class="offers-grid">
+          <article class="offer-card reveal-flip delay-1">
+            <img src="assets/65b8b3b8-11c8-4269-b4ae-8087348600a1.png" alt="عرض الطالب" style="width: 100%; height: 200px; object-fit: cover; border-radius: 16px; margin-bottom: 20px;">
+            <span class="offer-badge">فردي</span>
+            <h3>عرض الطالب</h3>
+            <p>بيتزا وسط + مشروب + صوص مجاني</p>
+            <strong>$6.99</strong>
+            <button class="offer-btn" data-offer="عرض الطالب">اختيار العرض</button>
+          </article>
+
+          <article class="offer-card featured reveal-flip delay-2">
+            <img src="assets/923e02c9-565f-4d5e-8a75-b36cc4aa137c.png" alt="عرض العائلة" style="width: 100%; height: 200px; object-fit: cover; border-radius: 16px; margin-bottom: 20px;">
+            <span class="offer-badge">الأكثر توفيرًا</span>
+            <h3>عرض العائلة</h3>
+            <p>2 بيتزا كبيرة + بطاطس + 4 مشروبات</p>
+            <strong>$19.99</strong>
+            <button class="offer-btn" data-offer="عرض العائلة">اختيار العرض</button>
+          </article>
+
+          <article class="offer-card reveal-flip delay-3">
+            <img src="assets/9bafbb56-aa77-4963-88cd-21b390e1f595.png" alt="عرض الأصدقاء" style="width: 100%; height: 200px; object-fit: cover; border-radius: 16px; margin-bottom: 20px;">
+            <span class="offer-badge">جديد</span>
+            <h3>عرض الأصدقاء</h3>
+            <p>3 بيتزا وسط + مشروبان + سلطة</p>
+            <strong>$24.99</strong>
+            <button class="offer-btn" data-offer="عرض الأصدقاء">اختيار العرض</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process observe-section" id="process">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-label">طريقة الطلب</span>
+          <h2>ثلاث خطوات فقط</h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card reveal-scale delay-1">
+            <span>01</span>
+            <h3>اختر الوجبة</h3>
+            <p>تصفح القائمة أو العروض واختر ما يناسبك.</p>
+          </article>
+          <article class="step-card reveal-scale delay-3">
+            <span>02</span>
+            <h3>أرسل بياناتك</h3>
+            <p>اكتب الاسم والهاتف والطلب في نموذج بسيط.</p>
+          </article>
+          <article class="step-card reveal-scale delay-5">
+            <span>03</span>
+            <h3>استلم ساخن</h3>
+            <p>نؤكد الطلب ونوصله لك خلال وقت قصير.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Delivery Section -->
+    <section class="delivery-banner observe-section">
+      <div class="delivery-banner-bg" style="background-image: url('assets/55d6444c-ad36-4c9e-848d-a1922c8eed05.png');"></div>
+      <div class="delivery-banner-overlay"></div>
+      <div class="container delivery-banner-content reveal-scale">
+        <div class="delivery-badge">🛵 توصيل سريع</div>
+        <h2>نوصل البيتزا الساخنة لباب منزلك</h2>
+        <p>خلال 30 دقيقة فقط داخل المدينة</p>
+        <a href="#order" class="btn btn-primary">اطلب الآن</a>
+      </div>
+    </section>
+
+    <section class="section reviews observe-section" id="reviews">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-label">آراء العملاء</span>
+          <h2>ماذا يقول عملاؤنا عنا؟</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal-flip delay-1">
+            <div class="stars">★★★★★</div>
+            <p>أفضل بيتزا تذوقتها في المدينة! التوصيل كان سريعاً والبيتزا وصلت ساخنة ولذيذة جداً.</p>
+            <div class="customer">
+              <span>م</span>
+              <div><strong>محمد علي</strong><small>عميل دائم</small></div>
+            </div>
+          </article>
+
+          <article class="review-card reveal-flip delay-3">
+            <div class="stars">★★★★★</div>
+            <p>العروض ممتازة ومناسبة للعائلات. المكونات طازجة والجبنة غنية جداً، أنصحكم بالتجربة!</p>
+            <div class="customer">
+              <span>س</span>
+              <div><strong>سارة أحمد</strong><small>طلب أونلاين</small></div>
+            </div>
+          </article>
+
+          <article class="review-card reveal-flip delay-5">
+            <div class="stars">★★★★★</div>
+            <p>طعم أصيل يذكرني ببيتزا إيطاليا الحقيقية. خدمة العملاء راقية جداً والتجربة رائعة.</p>
+            <div class="customer">
+              <span>ع</span>
+              <div><strong>عبدالله سالم</strong><small>محب للبيتزا</small></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section order-section observe-section" id="order">
+      <div class="container order-grid">
+        <div class="order-copy reveal-left">
+          <span class="section-label">إرسال الطلب</span>
+          <h2>جاهز للطلب؟ اكتب بياناتك وسنتواصل معك فوراً</h2>
+          <p>
+            أرسل طلبك الآن وسيقوم فريقنا بتجهيزه بأسرع وقت لضمان وصول وجبتك ساخنة وطازجة إلى باب منزلك.
+          </p>
+
+          <div class="contact-cards">
+            <div><span>📍</span><p><strong>العنوان</strong><small>المدينة الرئيسية، شارع المطاعم</small></p></div>
+            <div><span>🕒</span><p><strong>الدوام</strong><small>يوميًا من 12 ظهرًا حتى 12 ليلًا</small></p></div>
+            <div><span>☎️</span><p><strong>الهاتف</strong><small>777 000 000</small></p></div>
+          </div>
+        </div>
+
+        <form class="order-form reveal" id="orderForm" novalidate>
+          <div class="form-row">
+            <label for="name">الاسم الكامل</label>
+            <input type="text" id="name" placeholder="مثال: محمد أحمد" autocomplete="name" />
+          </div>
+
+          <div class="form-row">
+            <label for="phone">رقم الهاتف</label>
+            <input type="tel" id="phone" placeholder="مثال: 777000000" autocomplete="tel" />
+          </div>
+
+          <div class="form-row">
+            <label for="orderText">تفاصيل الطلب</label>
+            <textarea id="orderText" rows="5" placeholder="اكتب طلبك أو اختر من القائمة"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary full-btn">إرسال الطلب</button>
+          <p class="form-message" id="formMessage" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="brand footer-brand">
+          <img src="assets/logo.svg" alt="" />
+          <span>
+            <strong>بيتزا السلطان</strong>
+            <small>موقع عربي متجاوب</small>
+          </span>
+        </a>
+        <p>مطعم بيتزا السلطان، وجهتك الأولى لأشهى أنواع البيتزا والمأكولات الإيطالية في المدينة.</p>
+      </div>
+
+      <div>
+        <h3>روابط سريعة</h3>
+        <a href="#menu">القائمة</a>
+        <a href="#offers">العروض</a>
+        <a href="#order">الطلب</a>
+      </div>
+
+      <div>
+        <h3>المطور</h3>
+        <p>تم التطوير بواسطة <strong>Mohammed Alasad</strong></p>
+        <p class="tech">HTML • CSS • JavaScript • RTL</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="العودة للأعلى">↑</button>
+
+  <!-- Cart Drawer Overlay -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  
+  <!-- Cart Drawer -->
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="سلة المشتريات">
+    <div class="cart-header">
+      <h2>سلة المشتريات</h2>
+      <button class="close-cart" id="closeCartBtn" aria-label="إغلاق السلة">×</button>
+    </div>
+    
+    <div class="cart-items" id="cartItemsContainer">
+      <div class="empty-cart-msg">السلة فارغة حالياً 🛒</div>
+    </div>
+    
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>الإجمالي:</span>
+        <strong id="cartTotalPrice">$0.00</strong>
+      </div>
+      <button class="btn btn-primary full-btn" id="whatsappCheckoutBtn">إرسال الطلب عبر واتساب 📲</button>
+    </div>
+  </aside>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
